@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio | Haikal Aiman</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">
+        Haikal Aiman<span> / portfolio</span>
+      </a>
+
+      <button class="menu" aria-expanded="false">Menu</button>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="biodata.html">My Biodata</a>
+        <a href="portfolio.html" class="active">My Portfolio</a>
+        <a href="video.html">My Video</a>
+        <a href="comments.html">Your Comments</a>
+      </nav>
+    </header>
+
+    <main>
+      <p class="eyebrow">02 / WORK</p>
+      <h1>Project showcase.</h1>
+
+      <p class="lead">
+        Here are some of the projects I have worked on throughout my studies in
+        Multimedia Technology. These projects reflect my experience in
+        programming, system development and interface design.
+      </p>
+
+      <div class="projects">
+        <!-- Hospital Reservation System -->
+
+        <article>
+          <button class="project-cover" data-gallery="hospital">
+            <img
+              src="https://iramiram19.github.io/profile/hb1.png"
+              alt="Hospital Reservation System"
+            />
+          </button>
+
+          <small>WEB DEVELOPMENT</small>
+
+          <h2>Hospital Reservation System</h2>
+
+          <p>
+            A clinic interface designed to manage patient records, registration
+            and appointment schedules through a digital platform.
+          </p>
+
+          <button class="button" data-gallery="hospital">View Project</button>
+        </article>
+
+        <!-- UMS Room Booking System -->
+
+        <article>
+          <button class="project-cover" data-gallery="room">
+            <img
+              src="https://iramiram19.github.io/profile/rb2.jpg"
+              alt="UMS Room Booking System"
+            />
+          </button>
+
+          <small>UI/UX AND PROGRAMMING</small>
+
+          <h2>UMS Room Booking System</h2>
+
+          <p>
+            A campus facilities reservation system featuring room selection,
+            booking forms and administrative approval controls.
+          </p>
+
+          <button class="button" data-gallery="room">View Project</button>
+        </article>
+
+        <!-- Cinema Ticketing System -->
+
+        <article>
+          <button class="project-cover" data-gallery="cinema">
+            <img
+              src="https://iramiram19.github.io/profile/ct1.png"
+              alt="Cinema Ticketing System"
+            />
+          </button>
+
+          <small>PROGRAMMING AND SIMULATION</small>
+
+          <h2>Cinema Ticketing System</h2>
+
+          <p>
+            A console-based application demonstrating movie selection,
+            showtimes, input validation and ticket booking records.
+          </p>
+
+          <button class="button" data-gallery="cinema">View Project</button>
+        </article>
+      </div>
+
+      <!-- Hospital Project Gallery -->
+
+      <dialog class="gallery" id="hospital">
+        <div class="gallery-head">
+          <h2>Hospital Reservation System</h2>
+          <button class="button" data-close>Close</button>
+        </div>
+
+        <p>
+          A collection of screenshots showing the hospital reservation system
+          and its interface.
+        </p>
+
+        <div class="gallery-grid">
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/hb1.png"
+              alt="Hospital system screenshot 1"
+            />
+            <figcaption>Screenshot 01</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/hb2.png"
+              alt="Hospital system screenshot 2"
+            />
+            <figcaption>Screenshot 02</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/hb3.png"
+              alt="Hospital system screenshot 3"
+            />
+            <figcaption>Screenshot 03</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/hb4.png"
+              alt="Hospital system screenshot 4"
+            />
+            <figcaption>Screenshot 04</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/hb5.png"
+              alt="Hospital system screenshot 5"
+            />
+            <figcaption>Screenshot 05</figcaption>
+          </figure>
+        </div>
+      </dialog>
+
+      <!-- Room Booking Project Gallery -->
+
+      <dialog class="gallery" id="room">
+        <div class="gallery-head">
+          <h2>UMS Room Booking System</h2>
+          <button class="button" data-close>Close</button>
+        </div>
+
+        <p>
+          Screenshots of the campus room booking system, including its
+          reservation interface.
+        </p>
+
+        <div class="gallery-grid">
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/rb1.jpg"
+              alt="Room booking screenshot 1"
+            />
+            <figcaption>Screenshot 01</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/rb2.jpg"
+              alt="Room booking screenshot 2"
+            />
+            <figcaption>Screenshot 02</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/rb3.jpg"
+              alt="Room booking screenshot 3"
+            />
+            <figcaption>Screenshot 03</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/rb4.jpg"
+              alt="Room booking screenshot 4"
+            />
+            <figcaption>Screenshot 04</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/rb5.jpg"
+              alt="Room booking screenshot 5"
+            />
+            <figcaption>Screenshot 05</figcaption>
+          </figure>
+        </div>
+      </dialog>
+
+      <!-- Cinema Ticketing Project Gallery -->
+
+      <dialog class="gallery" id="cinema">
+        <div class="gallery-head">
+          <h2>Cinema Ticketing System</h2>
+          <button class="button" data-close>Close</button>
+        </div>
+
+        <p>
+          Screenshots demonstrating the cinema ticketing application and its
+          programming features.
+        </p>
+
+        <div class="gallery-grid">
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/ct1.png"
+              alt="Cinema ticketing screenshot 1"
+            />
+            <figcaption>Screenshot 01</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/ct2.png"
+              alt="Cinema ticketing screenshot 2"
+            />
+            <figcaption>Screenshot 02</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/ct3.png"
+              alt="Cinema ticketing screenshot 3"
+            />
+            <figcaption>Screenshot 03</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/ct4.png"
+              alt="Cinema ticketing screenshot 4"
+            />
+            <figcaption>Screenshot 04</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://iramiram19.github.io/profile/ct5.png"
+              alt="Cinema ticketing screenshot 5"
+            />
+            <figcaption>Screenshot 05</figcaption>
+          </figure>
+        </div>
+      </dialog>
+
+      <!-- University Events and Activities -->
+
+      <section class="university-events">
+        <p class="eyebrow">UNIVERSITY LIFE</p>
+
+        <h2>University Events &amp; Activities</h2>
+
+        <p class="lead">
+          Apart from academic studies, I also enjoy participating in university
+          programmes and student activities. These experiences have helped me
+          develop my teamwork, communication and leadership skills.
+        </p>
+
+        <div class="event-grid">
+          <!-- First Event -->
+
+          <article class="event-card">
+            <a href="images/event1.png" target="_blank" rel="noopener">
+              <img
+                src="images/event1.png"
+                alt="Sekretariat Rakan Muda UMSKAL in Kundasang"
+                loading="lazy"
+              />
+            </a>
+
+            <div class="event-content">
+              <small>15 - 17 NOVEMBER 2024</small>
+
+              <h3>Bengkel Pemantapan Sekretariat Rakan Muda</h3>
+
+              <p class="event-location">Sense Kundasang Residence, Sabah</p>
+
+              <p>
+                A university programme focused on teamwork, leadership and
+                strengthening relationships among members of Sekretariat Rakan
+                Muda UMSKAL.
+              </p>
+            </div>
+          </article>
+
+          <!-- Second Event -->
+
+          <article class="event-card">
+            <a href="images/event2.png" target="_blank" rel="noopener">
+              <img
+                src="images/event2.png"
+                alt="University student group activity"
+                loading="lazy"
+              />
+            </a>
+
+            <div class="event-content">
+              <small>STUDENT ACTIVITIES</small>
+
+              <h3>University Student Activity</h3>
+
+              <p class="event-location">Universiti Malaysia Sabah</p>
+
+              <p>
+                A memorable experience spending time with fellow university
+                students, building friendships and participating in group
+                activities.
+              </p>
+            </div>
+          </article>
+
+          <!-- Third Event -->
+
+          <article class="event-card">
+            <a href="images/event3.png" target="_blank" rel="noopener">
+              <img
+                src="images/event3.png"
+                alt="UMSKAL student gathering"
+                loading="lazy"
+              />
+            </a>
+
+            <div class="event-content">
+              <small>CAMPUS LIFE</small>
+
+              <h3>UMSKAL Student Gathering</h3>
+
+              <p class="event-location">UMS Kampus Antarabangsa Labuan</p>
+
+              <p>
+                One of my university memories with fellow students at UMSKAL,
+                celebrating friendship, cooperation and the university
+                community.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Interactive Animation -->
+
+      <section class="animation">
+        <div>
+          <p class="eyebrow">MULTIMEDIA EXPERIMENT</p>
+          <h2>Motion Study</h2>
+
+          <p>
+            A simple interactive animation exploring movement and timing using
+            CSS and JavaScript.
+          </p>
+
+          <button class="button" id="motion">Pause animation</button>
+        </div>
+
+        <div class="stage">
+          <div class="orbit">
+            <i></i>
+          </div>
+          <div class="core"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Mohammad Haikal Aiman bin Absari</span>
+      <span>Multimedia Web Programming</span>
+    </footer>
+  </body>
+</html>
