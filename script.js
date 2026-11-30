@@ -175,8 +175,7 @@ if (feedbackForm) {
 
       feedbackForm.reset();
 
-      statusMessage.textContent =
-        "Thank you! Your feedback has been saved in this browser.";
+      statusMessage.textContent = "Thank you for submitting your feedback!";
     } catch (error) {
       statusMessage.textContent =
         "Unable to save your feedback. Please try again.";
