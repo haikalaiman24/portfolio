@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
+
   <body>
     <header>
       <a class="brand" href="index.html">
@@ -60,9 +61,22 @@
             Thank you for visiting my portfolio. I appreciate your feedback and
             suggestions.
           </p>
+
+          <hr />
+
+          <h2>About Your Feedback</h2>
+
+          <p class="muted">
+            Your name, rating and comment may be displayed publicly after
+            approval. Your email address and gender will remain private.
+          </p>
         </section>
 
-        <form id="feedback">
+        <form
+          id="feedback"
+          action="https://formspree.io/f/xwlodbav"
+          method="POST"
+        >
           <h2>Feedback Form</h2>
 
           <label for="name">Full Name</label>
@@ -71,6 +85,7 @@
             id="name"
             name="name"
             placeholder="Enter your name"
+            maxlength="100"
             required
           />
 
@@ -105,9 +120,15 @@
             id="message"
             name="message"
             rows="5"
+            maxlength="1000"
             placeholder="Write your comments here..."
             required
           ></textarea>
+
+          <p class="muted">
+            Please do not include private information in your comment. Comments
+            will appear after approval.
+          </p>
 
           <div class="form-buttons">
             <button class="button" type="submit">Submit Feedback</button>
@@ -118,6 +139,23 @@
           <p id="status" role="status"></p>
         </form>
       </div>
+
+      <!-- PUBLIC VISITOR COMMENTS -->
+
+      <section class="visitor-comments">
+        <p class="eyebrow">VISITOR FEEDBACK</p>
+
+        <h2>Visitor Comments</h2>
+
+        <p class="lead">
+          Read feedback and suggestions shared by visitors to my personal
+          portfolio.
+        </p>
+
+        <p id="comment-count" aria-live="polite">Loading comments...</p>
+
+        <div id="comment-list"></div>
+      </section>
     </main>
 
     <footer>

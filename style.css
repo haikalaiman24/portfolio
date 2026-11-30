@@ -976,3 +976,140 @@ body:has(dialog[open]) {
     padding: 18px;
   }
 }
+
+/* ==============================
+   PUBLIC VISITOR COMMENTS
+============================== */
+
+.visitor-comments {
+  margin-top: 60px;
+  padding-top: 35px;
+  border-top: 1px solid var(--line);
+}
+
+.visitor-comments h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: normal;
+  color: var(--navy);
+  margin: 12px 0 18px;
+}
+
+#comment-count {
+  font-size: 14px;
+  color: #526b80;
+  margin: 25px 0;
+}
+
+#comment-list {
+  display: grid;
+  gap: 18px;
+}
+
+.comment-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 24px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.comment-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(18, 43, 70, 0.08);
+}
+
+.comment-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--navy);
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.comment-content {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.comment-content h3 {
+  font-size: 17px;
+  color: var(--navy);
+  margin: 0 0 5px;
+}
+
+.comment-date {
+  font-size: 12px;
+  color: #8292a3;
+  margin: 0;
+}
+
+.comment-rating {
+  display: inline-block;
+  background: #e4edf5;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: bold;
+  padding: 5px 12px;
+  border-radius: 4px;
+  margin: 10px 0;
+}
+
+.comment-message {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #526b80;
+  margin: 5px 0;
+  white-space: pre-wrap;
+}
+
+#status {
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#status.success {
+  color: #28734a;
+}
+
+#status.error {
+  color: #b42318;
+}
+
+#feedback button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Responsive visitor comments */
+
+@media (max-width: 760px) {
+  .visitor-comments {
+    margin-top: 40px;
+  }
+
+  .comment-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .comment-avatar {
+    width: 38px;
+    height: 38px;
+    font-size: 16px;
+  }
+}
