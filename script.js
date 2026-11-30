@@ -362,7 +362,7 @@ if (feedbackForm) {
             rating: rating,
             message: message,
             createdAt: firestore.serverTimestamp(),
-            approved: false,
+            approved: true,
           });
         }),
 
@@ -398,7 +398,7 @@ if (feedbackForm) {
 
         statusMessage.textContent =
           "Thank you! Your feedback has been submitted successfully. " +
-          "Your comment will appear after approval.";
+          "Your comment is now publicly visible.";
       }
 
       // Firebase successful, Formspree failed
@@ -408,7 +408,7 @@ if (feedbackForm) {
         statusMessage.className = "error";
 
         statusMessage.textContent =
-          "Your comment was saved and is awaiting approval, " +
+          "Your comment has been published, " +
           "but the email notification could not be sent.";
       }
 
